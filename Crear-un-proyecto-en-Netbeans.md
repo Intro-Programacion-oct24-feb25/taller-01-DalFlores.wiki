@@ -28,5 +28,3 @@ Colocamos un nombre al proyecto
 ![image](https://github.com/user-attachments/assets/2c4b8b62-c917-40a1-8dad-3178f857e3ce)
 
 
-
-

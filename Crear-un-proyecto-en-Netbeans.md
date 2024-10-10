@@ -29,7 +29,16 @@ Colocamos un nombre al proyecto
 
 ## Paso cinco 
 
-Ingresamos el codigo System 
+Ingresamos el codigo System.aout.ptintln y colocamos el mensaje "Hola Mundo"
+
+![image](https://github.com/user-attachments/assets/65843eca-1832-44fa-935d-6a8badf739c1)
+
+## Paso Seis
+ Verificamos el mensaje 
+
+![image](https://github.com/user-attachments/assets/10f63b6a-5b25-4754-ba03-aa4a2b4ace75)
+
+
 
 
 

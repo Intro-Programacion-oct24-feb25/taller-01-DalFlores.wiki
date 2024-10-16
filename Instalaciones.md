@@ -53,7 +53,7 @@
 
 ![image](https://github.com/user-attachments/assets/5d02c0d6-f97b-4d04-8932-174e681f6f17)
 
-## Paso 3 : Abrimos el archivo descargado y le damos clic en install now 
+## Paso 3 : Abrimos el archivo descargado y le damos clic en install now y le damos clik en Add python.exe to PATH
 
 ![image](https://github.com/user-attachments/assets/73aeda1a-6073-462f-a541-d7cc56289fd6)
 

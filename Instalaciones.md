@@ -30,6 +30,19 @@
 
 ## Paso 3: Abrimos el archivo descargado 
 
+![image](https://github.com/user-attachments/assets/5cd185dd-afcc-49b8-85d8-196393c6d8db)
+
+## Paso 4 : Damos clic en el botón de next y aceptamos las condiciones 
+
+![image](https://github.com/user-attachments/assets/c10e1bcc-83e5-4127-b3cd-3cb0790fe332)
+
+## Paso 5: Lo instalamos  
+
+![image](https://github.com/user-attachments/assets/f389ae91-29c3-49c1-a00a-6c02edc5fde8)
+
+![image](https://github.com/user-attachments/assets/c59dabf7-8eb0-43b6-9da0-dc4a9f5f09a9)
+
+
 # Proceso de instalación de Python 
 
 ## Paso 1 : Ingresamos a la página de descarga de python 

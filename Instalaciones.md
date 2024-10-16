@@ -30,18 +30,19 @@
 
 ## Paso 3: Abrimos el archivo descargado 
 
-![image](https://github.com/user-attachments/assets/5cd185dd-afcc-49b8-85d8-196393c6d8db)
+![image](https://github.com/user-attachments/assets/78fb27b8-1fb5-4292-8073-dad245cf1de0)
 
 ## Paso 4 : Damos clic en el botón de next y aceptamos las condiciones 
 
-![image](https://github.com/user-attachments/assets/c10e1bcc-83e5-4127-b3cd-3cb0790fe332)
+![image](https://github.com/user-attachments/assets/3e01a19c-f6a4-46bd-9db1-7abaa65eb586)
 
-## Paso 5: Lo instalamos  
+## Paso 5: Escogemos la carpeta de Java para poder instalar el programa 
 
-![image](https://github.com/user-attachments/assets/f389ae91-29c3-49c1-a00a-6c02edc5fde8)
+![image](https://github.com/user-attachments/assets/de9758b2-a483-4bc6-9d56-20343d4c40d2)
 
-![image](https://github.com/user-attachments/assets/c59dabf7-8eb0-43b6-9da0-dc4a9f5f09a9)
+## Paso 6: Lo instalamos 
 
+![image](https://github.com/user-attachments/assets/adc8fed9-842d-4c27-9578-a97ffa9acdbb)
 
 # Proceso de instalación de Python 
 

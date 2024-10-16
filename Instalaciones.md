@@ -10,7 +10,7 @@
 
 ## Paso 3 : Descargamos el archivo y lo abrimos 
 
-![image](https://github.com/user-attachments/assets/d3c6e224-0beb-45b9-b5d8-8d1be9539f9a)
+![image](https://github.com/user-attachments/assets/067818ca-4982-4cc9-b669-d8825835f586)
 
 ## Paso 4 : Lo instalamos 
 
@@ -56,7 +56,7 @@
 
 ## Paso 3 : Abrimos el archivo descargado y le damos clic en install now y le damos clik en Add python.exe to PATH
 
-![image](https://github.com/user-attachments/assets/73aeda1a-6073-462f-a541-d7cc56289fd6)
+![image](https://github.com/user-attachments/assets/045dce78-d602-4b43-b3fa-95d0e4d0d19a)
 
 ## Paso 4 : Esperamos que termine la instalación y eso seria todo 
 
